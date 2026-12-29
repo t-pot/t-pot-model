@@ -21,13 +21,22 @@ t-potのホームページで使っていたティーポットをテクスチャ
 | `model/teapot.fbx` | 接線つき。`model/textures/` を参照 |
 | `model/teapot.obj` / `.mtl` | 接線なし。`model/textures/` を参照 |
 | `model/teapot_high[_logo].glb` / `teapot_high.fbx` / `teapot_high.obj` | 高解像度版 |
-| `model/textures/teapot_basecolor.png` | 元の縞模様 |
-| `model/textures/teapot[_logo]_normal_gl.png` | 法線マップ (OpenGL, Y+)。glTF / Blender / Unity 用 |
-| `model/textures/teapot[_logo]_normal_dx.png` | 法線マップ (DirectX, Y-)。Unreal / DirectX 用 |
-| `model/textures/teapot[_high][_logo]_ao.png` | AO (環境遮蔽) |
-| `model/textures/teapot[_high][_logo]_sh1.png` | 遮蔽つき拡散反射の SH 係数 (1 次まで) |
-| `model/textures/teapot_logo_height.png` | ロゴのハイトマップ |
-| `model/textures/teapot_uv_layout.png` | 描き込み用の UV 展開図 |
+
+### テクスチャ (`model/textures/`)
+
+画像をクリックすると原寸で開きます。
+
+| 内容 | ロゴなし (既定) | ロゴあり |
+| --- | --- | --- |
+| ベースカラー (元の縞模様)。ロゴの有無によらず共通 | [<img src="docs/thumbs/basecolor.png" width="80" alt="teapot_basecolor.png">](model/textures/teapot_basecolor.png)<br>`teapot_basecolor.png` | - |
+| 法線マップ (OpenGL, Y+)。glTF / Blender / Unity 用 | [<img src="docs/thumbs/normal_gl.png" width="80" alt="teapot_normal_gl.png">](model/textures/teapot_normal_gl.png)<br>`teapot_normal_gl.png` | [<img src="docs/thumbs/logo_normal_gl.png" width="80" alt="teapot_logo_normal_gl.png">](model/textures/teapot_logo_normal_gl.png)<br>`teapot_logo_normal_gl.png` |
+| 法線マップ (DirectX, Y-)。Unreal / DirectX 用 | [<img src="docs/thumbs/normal_dx.png" width="80" alt="teapot_normal_dx.png">](model/textures/teapot_normal_dx.png)<br>`teapot_normal_dx.png` | [<img src="docs/thumbs/logo_normal_dx.png" width="80" alt="teapot_logo_normal_dx.png">](model/textures/teapot_logo_normal_dx.png)<br>`teapot_logo_normal_dx.png` |
+| AO (環境遮蔽) | [<img src="docs/thumbs/ao.png" width="80" alt="teapot_ao.png">](model/textures/teapot_ao.png)<br>`teapot_ao.png` | [<img src="docs/thumbs/logo_ao.png" width="80" alt="teapot_logo_ao.png">](model/textures/teapot_logo_ao.png)<br>`teapot_logo_ao.png` |
+| 遮蔽つき拡散反射の SH 係数 (1 次まで)。サムネイルは RGB のみ表示 | [<img src="docs/thumbs/sh1.png" width="80" alt="teapot_sh1.png">](model/textures/teapot_sh1.png)<br>`teapot_sh1.png` | [<img src="docs/thumbs/logo_sh1.png" width="80" alt="teapot_logo_sh1.png">](model/textures/teapot_logo_sh1.png)<br>`teapot_logo_sh1.png` |
+| ロゴのハイトマップ | - | [<img src="docs/thumbs/logo_height.png" width="80" alt="teapot_logo_height.png">](model/textures/teapot_logo_height.png)<br>`teapot_logo_height.png` |
+| 描き込み用の UV 展開図 | [<img src="docs/thumbs/uv_layout.png" width="80" alt="teapot_uv_layout.png">](model/textures/teapot_uv_layout.png)<br>`teapot_uv_layout.png` | - |
+
+AO と SH には、高解像度版専用の `teapot_high[_logo]_ao.png` と `teapot_high[_logo]_sh1.png` もあります。
 
 `_logo` が付くものは「t-pot」のロゴあり、付かないものはロゴなし (既定) です。ロゴなしの法線マップは凹凸のない一様な画像で、自作の法線マップに差し替えるための土台です。
 
